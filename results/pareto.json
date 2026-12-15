@@ -1,0 +1,322 @@
+{
+  "0.6|1|Bayes-fusion": {
+    "exposure_s_per_worker_h": 136.3940000000002,
+    "unattended_exposure_s_per_worker_h": 4.71580000000001,
+    "alarms_per_worker_h": 35.54,
+    "false_alert_s_per_worker_h": 393.76,
+    "switches_per_worker_h": 493.57,
+    "time_to_intervention_s": 0.054663723433510114,
+    "f1": 0.5400114019203912,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.6|1|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 135.06940000000012,
+    "unattended_exposure_s_per_worker_h": 9.424200000000022,
+    "alarms_per_worker_h": 29.770000000000003,
+    "false_alert_s_per_worker_h": 218.9,
+    "switches_per_worker_h": 421.78000000000003,
+    "time_to_intervention_s": 0.11162888770338339,
+    "f1": 0.6283437052633621,
+    "verifications_per_worker_h": 76.51000000000002
+  },
+  "0.6|3|Bayes-fusion": {
+    "exposure_s_per_worker_h": 71.6189999999996,
+    "unattended_exposure_s_per_worker_h": 12.360400000000014,
+    "alarms_per_worker_h": 8.870000000000001,
+    "false_alert_s_per_worker_h": 189.82999999999998,
+    "switches_per_worker_h": 56.75999999999999,
+    "time_to_intervention_s": 0.21418770679343496,
+    "f1": 0.372096189603218,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.6|3|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 73.27379999999958,
+    "unattended_exposure_s_per_worker_h": 17.399199999999972,
+    "alarms_per_worker_h": 7.62,
+    "false_alert_s_per_worker_h": 59.18999999999998,
+    "switches_per_worker_h": 44.45,
+    "time_to_intervention_s": 0.3284409867432327,
+    "f1": 0.47430750391949783,
+    "verifications_per_worker_h": 68.75999999999999
+  },
+  "0.6|5|Bayes-fusion": {
+    "exposure_s_per_worker_h": 81.98839999999981,
+    "unattended_exposure_s_per_worker_h": 21.813199999999952,
+    "alarms_per_worker_h": 7.2200000000000015,
+    "false_alert_s_per_worker_h": 210.49999999999994,
+    "switches_per_worker_h": 38.37,
+    "time_to_intervention_s": 0.3652573486144618,
+    "f1": 0.38708678815993336,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.6|5|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 88.39619999999933,
+    "unattended_exposure_s_per_worker_h": 27.4109999999999,
+    "alarms_per_worker_h": 6.14,
+    "false_alert_s_per_worker_h": 59.410000000000004,
+    "switches_per_worker_h": 27.72,
+    "time_to_intervention_s": 0.47232113067978493,
+    "f1": 0.5230488762716845,
+    "verifications_per_worker_h": 73.78
+  },
+  "0.6|10|Bayes-fusion": {
+    "exposure_s_per_worker_h": 118.50740000000019,
+    "unattended_exposure_s_per_worker_h": 45.05939999999996,
+    "alarms_per_worker_h": 4.929999999999999,
+    "false_alert_s_per_worker_h": 315.75,
+    "switches_per_worker_h": 26.449999999999996,
+    "time_to_intervention_s": 0.615127416230035,
+    "f1": 0.48506918612899297,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.6|10|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 150.9883999999998,
+    "unattended_exposure_s_per_worker_h": 62.070599999999786,
+    "alarms_per_worker_h": 4.67,
+    "false_alert_s_per_worker_h": 124.08999999999999,
+    "switches_per_worker_h": 22.029999999999998,
+    "time_to_intervention_s": 0.7285786785253956,
+    "f1": 0.6434515066835328,
+    "verifications_per_worker_h": 73.25
+  },
+  "0.8|1|Bayes-fusion": {
+    "exposure_s_per_worker_h": 127.65299999999893,
+    "unattended_exposure_s_per_worker_h": 15.91040000000001,
+    "alarms_per_worker_h": 12.579999999999998,
+    "false_alert_s_per_worker_h": 208.36999999999998,
+    "switches_per_worker_h": 199.20999999999998,
+    "time_to_intervention_s": 0.2413544419922014,
+    "f1": 0.6108650175146126,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.8|1|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 161.11340000000092,
+    "unattended_exposure_s_per_worker_h": 21.0125999999999,
+    "alarms_per_worker_h": 19.45,
+    "false_alert_s_per_worker_h": 163.78,
+    "switches_per_worker_h": 312.94,
+    "time_to_intervention_s": 0.2321597103081281,
+    "f1": 0.6589734147517018,
+    "verifications_per_worker_h": 80.65
+  },
+  "0.8|3|Bayes-fusion": {
+    "exposure_s_per_worker_h": 101.3939999999984,
+    "unattended_exposure_s_per_worker_h": 33.80659999999946,
+    "alarms_per_worker_h": 5.82,
+    "false_alert_s_per_worker_h": 101.03,
+    "switches_per_worker_h": 31.630000000000003,
+    "time_to_intervention_s": 0.47660717691814736,
+    "f1": 0.5285859074056266,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.8|3|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 109.4825999999977,
+    "unattended_exposure_s_per_worker_h": 40.95719999999901,
+    "alarms_per_worker_h": 5.49,
+    "false_alert_s_per_worker_h": 43.01,
+    "switches_per_worker_h": 32.36,
+    "time_to_intervention_s": 0.5815004307044479,
+    "f1": 0.5115381230025862,
+    "verifications_per_worker_h": 72.1
+  },
+  "0.8|5|Bayes-fusion": {
+    "exposure_s_per_worker_h": 119.25919999999844,
+    "unattended_exposure_s_per_worker_h": 45.2013999999988,
+    "alarms_per_worker_h": 4.9399999999999995,
+    "false_alert_s_per_worker_h": 125.09,
+    "switches_per_worker_h": 26.390000000000004,
+    "time_to_intervention_s": 0.5093617190727573,
+    "f1": 0.5668291577839141,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.8|5|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 136.61339999999817,
+    "unattended_exposure_s_per_worker_h": 59.25239999999832,
+    "alarms_per_worker_h": 4.6,
+    "false_alert_s_per_worker_h": 54.0,
+    "switches_per_worker_h": 24.270000000000003,
+    "time_to_intervention_s": 0.7139372147224006,
+    "f1": 0.5471676380164736,
+    "verifications_per_worker_h": 74.14000000000001
+  },
+  "0.8|10|Bayes-fusion": {
+    "exposure_s_per_worker_h": 142.0745999999991,
+    "unattended_exposure_s_per_worker_h": 63.98479999999902,
+    "alarms_per_worker_h": 3.63,
+    "false_alert_s_per_worker_h": 219.58,
+    "switches_per_worker_h": 20.1,
+    "time_to_intervention_s": 0.7366158280317452,
+    "f1": 0.635016117302295,
+    "verifications_per_worker_h": 0.0
+  },
+  "0.8|10|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 171.896599999999,
+    "unattended_exposure_s_per_worker_h": 88.90119999999789,
+    "alarms_per_worker_h": 3.3600000000000003,
+    "false_alert_s_per_worker_h": 108.72,
+    "switches_per_worker_h": 18.25,
+    "time_to_intervention_s": 1.0938104780042157,
+    "f1": 0.6176627857869719,
+    "verifications_per_worker_h": 69.05999999999999
+  },
+  "1.0|1|Bayes-fusion": {
+    "exposure_s_per_worker_h": 141.23659999999927,
+    "unattended_exposure_s_per_worker_h": 22.946599999999798,
+    "alarms_per_worker_h": 8.970000000000002,
+    "false_alert_s_per_worker_h": 162.76,
+    "switches_per_worker_h": 154.3,
+    "time_to_intervention_s": 0.31419647805150647,
+    "f1": 0.6419955497916717,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.0|1|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 165.48100000000076,
+    "unattended_exposure_s_per_worker_h": 29.75299999999969,
+    "alarms_per_worker_h": 13.680000000000001,
+    "false_alert_s_per_worker_h": 115.07000000000001,
+    "switches_per_worker_h": 228.49,
+    "time_to_intervention_s": 0.3274153568836356,
+    "f1": 0.6674285776645716,
+    "verifications_per_worker_h": 66.01
+  },
+  "1.0|3|Bayes-fusion": {
+    "exposure_s_per_worker_h": 113.15099999999799,
+    "unattended_exposure_s_per_worker_h": 41.2969999999989,
+    "alarms_per_worker_h": 5.08,
+    "false_alert_s_per_worker_h": 66.38000000000001,
+    "switches_per_worker_h": 25.68,
+    "time_to_intervention_s": 0.43191565966230155,
+    "f1": 0.5578070384592844,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.0|3|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 113.19379999999785,
+    "unattended_exposure_s_per_worker_h": 42.35779999999933,
+    "alarms_per_worker_h": 5.279999999999999,
+    "false_alert_s_per_worker_h": 36.82,
+    "switches_per_worker_h": 28.52,
+    "time_to_intervention_s": 0.610962821309495,
+    "f1": 0.5510272603744086,
+    "verifications_per_worker_h": 78.08
+  },
+  "1.0|5|Bayes-fusion": {
+    "exposure_s_per_worker_h": 128.41259999999747,
+    "unattended_exposure_s_per_worker_h": 52.528799999998434,
+    "alarms_per_worker_h": 4.569999999999999,
+    "false_alert_s_per_worker_h": 92.0,
+    "switches_per_worker_h": 22.549999999999997,
+    "time_to_intervention_s": 0.4882253527148109,
+    "f1": 0.5890598302137283,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.0|5|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 141.2609999999989,
+    "unattended_exposure_s_per_worker_h": 62.38619999999796,
+    "alarms_per_worker_h": 4.549999999999999,
+    "false_alert_s_per_worker_h": 49.19,
+    "switches_per_worker_h": 22.259999999999998,
+    "time_to_intervention_s": 0.7274126244645325,
+    "f1": 0.5714527539943942,
+    "verifications_per_worker_h": 68.14
+  },
+  "1.0|10|Bayes-fusion": {
+    "exposure_s_per_worker_h": 149.37699999999887,
+    "unattended_exposure_s_per_worker_h": 70.5367999999989,
+    "alarms_per_worker_h": 3.3899999999999997,
+    "false_alert_s_per_worker_h": 188.63,
+    "switches_per_worker_h": 18.49,
+    "time_to_intervention_s": 0.7690141912243844,
+    "f1": 0.6698926918493742,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.0|10|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 187.93979999999974,
+    "unattended_exposure_s_per_worker_h": 99.01679999999752,
+    "alarms_per_worker_h": 3.2399999999999998,
+    "false_alert_s_per_worker_h": 109.95,
+    "switches_per_worker_h": 18.169999999999998,
+    "time_to_intervention_s": 1.0854947163180961,
+    "f1": 0.6477515223303792,
+    "verifications_per_worker_h": 68.04
+  },
+  "1.2|1|Bayes-fusion": {
+    "exposure_s_per_worker_h": 173.92139999999875,
+    "unattended_exposure_s_per_worker_h": 59.23039999999859,
+    "alarms_per_worker_h": 5.380000000000001,
+    "false_alert_s_per_worker_h": 117.39000000000001,
+    "switches_per_worker_h": 90.03999999999999,
+    "time_to_intervention_s": 0.6821249985138298,
+    "f1": 0.4619039621818687,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.2|1|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 226.20320000000476,
+    "unattended_exposure_s_per_worker_h": 94.58579999999745,
+    "alarms_per_worker_h": 9.16,
+    "false_alert_s_per_worker_h": 85.14,
+    "switches_per_worker_h": 168.87999999999997,
+    "time_to_intervention_s": 0.935755427369803,
+    "f1": 0.42975632786343737,
+    "verifications_per_worker_h": 71.87999999999998
+  },
+  "1.2|3|Bayes-fusion": {
+    "exposure_s_per_worker_h": 297.15640000001736,
+    "unattended_exposure_s_per_worker_h": 237.04620000001495,
+    "alarms_per_worker_h": 2.6799999999999997,
+    "false_alert_s_per_worker_h": 40.79,
+    "switches_per_worker_h": 15.979999999999999,
+    "time_to_intervention_s": 1.7919138427644719,
+    "f1": 0.26324481311441056,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.2|3|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 265.4118000000152,
+    "unattended_exposure_s_per_worker_h": 198.94600000000997,
+    "alarms_per_worker_h": 3.750000000000001,
+    "false_alert_s_per_worker_h": 25.74,
+    "switches_per_worker_h": 20.36,
+    "time_to_intervention_s": 2.153237719435302,
+    "f1": 0.3116109913486132,
+    "verifications_per_worker_h": 70.57
+  },
+  "1.2|5|Bayes-fusion": {
+    "exposure_s_per_worker_h": 295.7480000000179,
+    "unattended_exposure_s_per_worker_h": 229.7368000000137,
+    "alarms_per_worker_h": 2.48,
+    "false_alert_s_per_worker_h": 58.3,
+    "switches_per_worker_h": 14.959999999999999,
+    "time_to_intervention_s": 1.6022762750443704,
+    "f1": 0.3032735630509096,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.2|5|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 299.1876000000187,
+    "unattended_exposure_s_per_worker_h": 225.67360000001221,
+    "alarms_per_worker_h": 3.11,
+    "false_alert_s_per_worker_h": 38.230000000000004,
+    "switches_per_worker_h": 17.0,
+    "time_to_intervention_s": 2.3514008490681038,
+    "f1": 0.3237358163684246,
+    "verifications_per_worker_h": 69.63
+  },
+  "1.2|10|Bayes-fusion": {
+    "exposure_s_per_worker_h": 329.39340000001886,
+    "unattended_exposure_s_per_worker_h": 254.38540000001495,
+    "alarms_per_worker_h": 2.0,
+    "false_alert_s_per_worker_h": 126.57000000000001,
+    "switches_per_worker_h": 12.709999999999999,
+    "time_to_intervention_s": 1.7360314474018161,
+    "f1": 0.36660255477624776,
+    "verifications_per_worker_h": 0.0
+  },
+  "1.2|10|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 336.1498000000187,
+    "unattended_exposure_s_per_worker_h": 245.18620000001357,
+    "alarms_per_worker_h": 2.3,
+    "false_alert_s_per_worker_h": 87.42,
+    "switches_per_worker_h": 13.75,
+    "time_to_intervention_s": 1.966795669791514,
+    "f1": 0.4102052183084652,
+    "verifications_per_worker_h": 65.13
+  }
+}

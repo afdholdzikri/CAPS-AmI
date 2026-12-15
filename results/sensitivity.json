@@ -1,0 +1,242 @@
+{
+  "occl_on|0.00417|CV-only": {
+    "exposure_s_per_worker_h": 131.78279999999864,
+    "unattended_exposure_s_per_worker_h": 50.09339999999899,
+    "alarms_per_worker_h": 4.4399999999999995,
+    "false_alert_s_per_worker_h": 122.67,
+    "switches_per_worker_h": 23.380000000000003,
+    "time_to_intervention_s": 0.632598532150795,
+    "f1": 0.40318446790542806,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.00417|Bayes-fusion": {
+    "exposure_s_per_worker_h": 133.98119999999764,
+    "unattended_exposure_s_per_worker_h": 54.61559999999834,
+    "alarms_per_worker_h": 4.470000000000001,
+    "false_alert_s_per_worker_h": 68.13,
+    "switches_per_worker_h": 21.63,
+    "time_to_intervention_s": 0.6755430318593503,
+    "f1": 0.6272502182666165,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.00417|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 136.21839999999824,
+    "unattended_exposure_s_per_worker_h": 57.91439999999907,
+    "alarms_per_worker_h": 4.58,
+    "false_alert_s_per_worker_h": 51.86,
+    "switches_per_worker_h": 23.099999999999998,
+    "time_to_intervention_s": 0.7312215863538037,
+    "f1": 0.579507884004747,
+    "verifications_per_worker_h": 106.5
+  },
+  "occl_on|0.01667|CV-only": {
+    "exposure_s_per_worker_h": 129.93519999999862,
+    "unattended_exposure_s_per_worker_h": 53.24919999999888,
+    "alarms_per_worker_h": 5.6,
+    "false_alert_s_per_worker_h": 195.41000000000003,
+    "switches_per_worker_h": 28.51,
+    "time_to_intervention_s": 0.7010342507060188,
+    "f1": 0.37384984206269856,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.01667|Bayes-fusion": {
+    "exposure_s_per_worker_h": 128.41259999999747,
+    "unattended_exposure_s_per_worker_h": 52.528799999998434,
+    "alarms_per_worker_h": 4.569999999999999,
+    "false_alert_s_per_worker_h": 92.0,
+    "switches_per_worker_h": 22.549999999999997,
+    "time_to_intervention_s": 0.4882253527148109,
+    "f1": 0.5890598302137283,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.01667|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 141.2609999999989,
+    "unattended_exposure_s_per_worker_h": 62.38619999999796,
+    "alarms_per_worker_h": 4.549999999999999,
+    "false_alert_s_per_worker_h": 49.19,
+    "switches_per_worker_h": 22.259999999999998,
+    "time_to_intervention_s": 0.7274126244645325,
+    "f1": 0.5714527539943942,
+    "verifications_per_worker_h": 68.14
+  },
+  "occl_on|0.05000|CV-only": {
+    "exposure_s_per_worker_h": 134.76420000000007,
+    "unattended_exposure_s_per_worker_h": 52.79779999999943,
+    "alarms_per_worker_h": 7.260000000000001,
+    "false_alert_s_per_worker_h": 342.52,
+    "switches_per_worker_h": 40.74,
+    "time_to_intervention_s": 0.5726447008683777,
+    "f1": 0.37387684856965037,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.05000|Bayes-fusion": {
+    "exposure_s_per_worker_h": 133.99419999999765,
+    "unattended_exposure_s_per_worker_h": 55.21739999999839,
+    "alarms_per_worker_h": 5.540000000000001,
+    "false_alert_s_per_worker_h": 142.67000000000002,
+    "switches_per_worker_h": 26.939999999999998,
+    "time_to_intervention_s": 0.6977796365923927,
+    "f1": 0.5328331695482857,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.05000|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 145.1347999999992,
+    "unattended_exposure_s_per_worker_h": 66.14959999999785,
+    "alarms_per_worker_h": 4.54,
+    "false_alert_s_per_worker_h": 47.18,
+    "switches_per_worker_h": 21.55,
+    "time_to_intervention_s": 0.7862145118522486,
+    "f1": 0.5613196753485907,
+    "verifications_per_worker_h": 32.43
+  },
+  "occl_on|0.12500|CV-only": {
+    "exposure_s_per_worker_h": 149.2537999999994,
+    "unattended_exposure_s_per_worker_h": 65.79419999999908,
+    "alarms_per_worker_h": 9.7,
+    "false_alert_s_per_worker_h": 469.81000000000006,
+    "switches_per_worker_h": 52.379999999999995,
+    "time_to_intervention_s": 0.8216913597006441,
+    "f1": 0.34204166913371803,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.12500|Bayes-fusion": {
+    "exposure_s_per_worker_h": 142.00599999999795,
+    "unattended_exposure_s_per_worker_h": 63.948599999997995,
+    "alarms_per_worker_h": 5.32,
+    "false_alert_s_per_worker_h": 206.76,
+    "switches_per_worker_h": 27.429999999999996,
+    "time_to_intervention_s": 0.8094564752824841,
+    "f1": 0.4533805200661531,
+    "verifications_per_worker_h": 0.0
+  },
+  "occl_on|0.12500|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 161.40739999999897,
+    "unattended_exposure_s_per_worker_h": 84.54239999999717,
+    "alarms_per_worker_h": 4.35,
+    "false_alert_s_per_worker_h": 44.599999999999994,
+    "switches_per_worker_h": 21.79,
+    "time_to_intervention_s": 1.090673299380518,
+    "f1": 0.5082941621655365,
+    "verifications_per_worker_h": 37.88
+  },
+  "drop_on|0.00042|CV-only": {
+    "exposure_s_per_worker_h": 139.278999999998,
+    "unattended_exposure_s_per_worker_h": 58.82799999999834,
+    "alarms_per_worker_h": 5.429999999999999,
+    "false_alert_s_per_worker_h": 202.12,
+    "switches_per_worker_h": 29.120000000000005,
+    "time_to_intervention_s": 0.7343446115818677,
+    "f1": 0.39285453462386927,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.00042|Bayes-fusion": {
+    "exposure_s_per_worker_h": 127.68019999999782,
+    "unattended_exposure_s_per_worker_h": 54.39199999999833,
+    "alarms_per_worker_h": 4.04,
+    "false_alert_s_per_worker_h": 77.16,
+    "switches_per_worker_h": 20.970000000000002,
+    "time_to_intervention_s": 0.6607327227218999,
+    "f1": 0.6075713081274902,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.00042|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 137.40159999999804,
+    "unattended_exposure_s_per_worker_h": 62.94759999999783,
+    "alarms_per_worker_h": 4.52,
+    "false_alert_s_per_worker_h": 47.730000000000004,
+    "switches_per_worker_h": 21.62,
+    "time_to_intervention_s": 0.7307409425111101,
+    "f1": 0.5572546740071118,
+    "verifications_per_worker_h": 75.51
+  },
+  "drop_on|0.00167|CV-only": {
+    "exposure_s_per_worker_h": 135.66019999999938,
+    "unattended_exposure_s_per_worker_h": 50.905599999999346,
+    "alarms_per_worker_h": 5.72,
+    "false_alert_s_per_worker_h": 203.67,
+    "switches_per_worker_h": 31.07,
+    "time_to_intervention_s": 0.5660564031646917,
+    "f1": 0.39969798924640776,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.00167|Bayes-fusion": {
+    "exposure_s_per_worker_h": 133.5147999999987,
+    "unattended_exposure_s_per_worker_h": 52.163199999998724,
+    "alarms_per_worker_h": 4.959999999999999,
+    "false_alert_s_per_worker_h": 115.03999999999999,
+    "switches_per_worker_h": 24.990000000000002,
+    "time_to_intervention_s": 0.49027897348888694,
+    "f1": 0.5812418317627098,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.00167|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 136.84799999999763,
+    "unattended_exposure_s_per_worker_h": 63.238199999997995,
+    "alarms_per_worker_h": 4.6,
+    "false_alert_s_per_worker_h": 48.290000000000006,
+    "switches_per_worker_h": 21.82,
+    "time_to_intervention_s": 0.7813634420273059,
+    "f1": 0.5572786097946419,
+    "verifications_per_worker_h": 56.220000000000006
+  },
+  "drop_on|0.00667|CV-only": {
+    "exposure_s_per_worker_h": 146.95199999999934,
+    "unattended_exposure_s_per_worker_h": 60.733399999998724,
+    "alarms_per_worker_h": 5.93,
+    "false_alert_s_per_worker_h": 210.32999999999998,
+    "switches_per_worker_h": 31.750000000000007,
+    "time_to_intervention_s": 0.7655673681911438,
+    "f1": 0.3857177521850044,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.00667|Bayes-fusion": {
+    "exposure_s_per_worker_h": 132.62459999999902,
+    "unattended_exposure_s_per_worker_h": 50.413399999999065,
+    "alarms_per_worker_h": 6.1000000000000005,
+    "false_alert_s_per_worker_h": 206.60999999999999,
+    "switches_per_worker_h": 32.78,
+    "time_to_intervention_s": 0.6275760208019816,
+    "f1": 0.4797855611816325,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.00667|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 141.85919999999842,
+    "unattended_exposure_s_per_worker_h": 60.71319999999823,
+    "alarms_per_worker_h": 4.11,
+    "false_alert_s_per_worker_h": 50.559999999999995,
+    "switches_per_worker_h": 20.84,
+    "time_to_intervention_s": 0.6332061126372128,
+    "f1": 0.5931085971521927,
+    "verifications_per_worker_h": 37.14
+  },
+  "drop_on|0.02500|CV-only": {
+    "exposure_s_per_worker_h": 132.58779999999967,
+    "unattended_exposure_s_per_worker_h": 51.61599999999928,
+    "alarms_per_worker_h": 5.5200000000000005,
+    "false_alert_s_per_worker_h": 212.52000000000004,
+    "switches_per_worker_h": 30.72,
+    "time_to_intervention_s": 0.6561151355649222,
+    "f1": 0.3748445141403018,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.02500|Bayes-fusion": {
+    "exposure_s_per_worker_h": 130.23759999999967,
+    "unattended_exposure_s_per_worker_h": 44.78019999999927,
+    "alarms_per_worker_h": 6.33,
+    "false_alert_s_per_worker_h": 272.97,
+    "switches_per_worker_h": 37.589999999999996,
+    "time_to_intervention_s": 0.561789793547441,
+    "f1": 0.4532103800628608,
+    "verifications_per_worker_h": 0.0
+  },
+  "drop_on|0.02500|CAPS (evidential)": {
+    "exposure_s_per_worker_h": 135.93839999999824,
+    "unattended_exposure_s_per_worker_h": 58.59259999999832,
+    "alarms_per_worker_h": 3.91,
+    "false_alert_s_per_worker_h": 48.92999999999999,
+    "switches_per_worker_h": 19.21,
+    "time_to_intervention_s": 0.8020937612299145,
+    "f1": 0.5943975421101043,
+    "verifications_per_worker_h": 30.829999999999995
+  }
+}

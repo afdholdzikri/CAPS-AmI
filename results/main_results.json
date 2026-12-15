@@ -1,0 +1,342 @@
+{
+  "CV-only | open-loop": {
+    "exposure_s_per_worker_h": [
+      291.3656000000045,
+      42.614087635899914
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      44.24169999999907,
+      16.466186932923012
+    ],
+    "alarms_per_worker_h": [
+      292.635,
+      22.088147839961596
+    ],
+    "false_alert_s_per_worker_h": [
+      405.82500000000005,
+      32.762751334404136
+    ],
+    "switches_per_worker_h": [
+      584.82,
+      44.16174362499742
+    ],
+    "time_to_intervention_s": [
+      0.30692497830675114,
+      0.1548752818777083
+    ],
+    "f1": [
+      0.5839389242795394,
+      0.04039800315453472
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "CV-only | closed-loop": {
+    "exposure_s_per_worker_h": [
+      134.2350999999988,
+      16.141161104145574
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      55.01739999999889,
+      10.473283727656021
+    ],
+    "alarms_per_worker_h": [
+      5.584999999999999,
+      0.8557306819321134
+    ],
+    "false_alert_s_per_worker_h": [
+      197.44,
+      18.24492806234105
+    ],
+    "switches_per_worker_h": [
+      29.325,
+      2.2024702041117377
+    ],
+    "time_to_intervention_s": [
+      0.680428944109435,
+      0.21377362839360078
+    ],
+    "f1": [
+      0.38341557859286163,
+      0.030455273879384306
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "Wearable-only | open-loop": {
+    "exposure_s_per_worker_h": [
+      92.65200000000027,
+      22.263441135637805
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      10.83299999999998,
+      10.422088610254628
+    ],
+    "alarms_per_worker_h": [
+      44.01,
+      8.686477997439468
+    ],
+    "false_alert_s_per_worker_h": [
+      2096.8500000000004,
+      233.5691064760064
+    ],
+    "switches_per_worker_h": [
+      86.76500000000001,
+      17.413537119149574
+    ],
+    "time_to_intervention_s": [
+      0.08892286195102111,
+      0.09919805311140698
+    ],
+    "f1": [
+      0.10753780551221381,
+      0.026283109248592236
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "Wearable-only | closed-loop": {
+    "exposure_s_per_worker_h": [
+      85.65879999999979,
+      18.000334845774525
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      22.088199999999972,
+      12.940963254719444
+    ],
+    "alarms_per_worker_h": [
+      3.25,
+      0.49040799340956914
+    ],
+    "false_alert_s_per_worker_h": [
+      2051.5099999999998,
+      220.01214716465094
+    ],
+    "switches_per_worker_h": [
+      14.165000000000001,
+      2.0411455117163992
+    ],
+    "time_to_intervention_s": [
+      0.20044933453604977,
+      0.10300091088400079
+    ],
+    "f1": [
+      0.10546878542957272,
+      0.01769188107916781
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "Rule-OR | open-loop": {
+    "exposure_s_per_worker_h": [
+      130.6258000000003,
+      37.55305406967616
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      0.6689999999999998,
+      1.0252360703759889
+    ],
+    "alarms_per_worker_h": [
+      104.86500000000001,
+      23.256811367855224
+    ],
+    "false_alert_s_per_worker_h": [
+      2202.4100000000003,
+      197.57510192329397
+    ],
+    "switches_per_worker_h": [
+      208.32,
+      46.586871541240036
+    ],
+    "time_to_intervention_s": [
+      0.003672853085426661,
+      0.005701734635456792
+    ],
+    "f1": [
+      0.14536766768451295,
+      0.03408311749597203
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "Rule-OR | closed-loop": {
+    "exposure_s_per_worker_h": [
+      66.74629999999978,
+      9.668036662632073
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      8.292100000000007,
+      2.287680351360305
+    ],
+    "alarms_per_worker_h": [
+      4.389999999999999,
+      0.5855766388782939
+    ],
+    "false_alert_s_per_worker_h": [
+      2121.86,
+      229.90566195724716
+    ],
+    "switches_per_worker_h": [
+      18.325000000000003,
+      2.6572307013129293
+    ],
+    "time_to_intervention_s": [
+      0.10330102471560418,
+      0.026539141192315013
+    ],
+    "f1": [
+      0.09187804140574687,
+      0.014514816255993207
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "Bayes-fusion | open-loop": {
+    "exposure_s_per_worker_h": [
+      161.15969999999902,
+      22.162711181396816
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      37.60979999999907,
+      12.019601256280563
+    ],
+    "alarms_per_worker_h": [
+      84.095,
+      6.263742890636556
+    ],
+    "false_alert_s_per_worker_h": [
+      100.295,
+      13.713076788233924
+    ],
+    "switches_per_worker_h": [
+      168.01500000000001,
+      12.539508562938183
+    ],
+    "time_to_intervention_s": [
+      0.5985593956464247,
+      0.23324876607981382
+    ],
+    "f1": [
+      0.6260136952281238,
+      0.05977837996765912
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "Bayes-fusion | closed-loop": {
+    "exposure_s_per_worker_h": [
+      133.5601999999978,
+      19.547586387070638
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      56.286499999998185,
+      15.678740024311866
+    ],
+    "alarms_per_worker_h": [
+      4.62,
+      0.8096912991998864
+    ],
+    "false_alert_s_per_worker_h": [
+      94.455,
+      20.71046776391108
+    ],
+    "switches_per_worker_h": [
+      23.02,
+      3.407433051433293
+    ],
+    "time_to_intervention_s": [
+      0.6156146757788725,
+      0.255103028582602
+    ],
+    "f1": [
+      0.5776054667573838,
+      0.0602503507462445
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "CAPS (evidential) | open-loop": {
+    "exposure_s_per_worker_h": [
+      185.4909999999997,
+      33.03213031882852
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      46.21429999999856,
+      22.904849750869534
+    ],
+    "alarms_per_worker_h": [
+      109.65,
+      9.758304155948412
+    ],
+    "false_alert_s_per_worker_h": [
+      99.85000000000001,
+      10.605823871816844
+    ],
+    "switches_per_worker_h": [
+      219.16000000000003,
+      19.471964461758862
+    ],
+    "time_to_intervention_s": [
+      0.6232487754789704,
+      0.35572134468356603
+    ],
+    "f1": [
+      0.6462850527049638,
+      0.07406878551643385
+    ],
+    "verifications_per_worker_h": [
+      0.0,
+      0.0
+    ]
+  },
+  "CAPS (evidential) | closed-loop": {
+    "exposure_s_per_worker_h": [
+      135.56889999999856,
+      21.678330788831307
+    ],
+    "unattended_exposure_s_per_worker_h": [
+      59.549399999998215,
+      17.23526035892571
+    ],
+    "alarms_per_worker_h": [
+      4.54,
+      0.654522726878143
+    ],
+    "false_alert_s_per_worker_h": [
+      47.66000000000001,
+      6.527817399406941
+    ],
+    "switches_per_worker_h": [
+      21.77,
+      2.4353849798337843
+    ],
+    "time_to_intervention_s": [
+      0.7116029551792128,
+      0.19237107554398325
+    ],
+    "f1": [
+      0.5704423356868029,
+      0.060902920920423015
+    ],
+    "verifications_per_worker_h": [
+      63.61,
+      12.530798059182025
+    ]
+  }
+}
