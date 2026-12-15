@@ -1,0 +1,110 @@
+{
+  "CAPS closed vs Bayes closed|exposure_s_per_worker_h": {
+    "mean_diff": 2.0087000000007755,
+    "ci95": [
+      -9.714394999998996,
+      13.013242500000612
+    ],
+    "p": 0.7401027679443359,
+    "rel_change_pct": 1.5039660018484613
+  },
+  "CAPS closed vs Bayes closed|alarms_per_worker_h": {
+    "mean_diff": -0.07999999999999999,
+    "ci95": [
+      -0.530125,
+      0.365
+    ],
+    "p": 0.7531604766845703,
+    "rel_change_pct": -1.7316017316017314
+  },
+  "CAPS closed vs Bayes closed|false_alert_s_per_worker_h": {
+    "mean_diff": -46.795,
+    "ci95": [
+      -55.555249999999994,
+      -37.889875
+    ],
+    "p": 1.9073486328125e-06,
+    "rel_change_pct": -49.54210999947065
+  },
+  "CAPS closed vs Bayes closed|f1": {
+    "mean_diff": -0.007163131070581016,
+    "ci95": [
+      -0.039034871793932634,
+      0.025268384561999306
+    ],
+    "p": 0.6763916015625,
+    "rel_change_pct": -1.240142533759952
+  },
+  "CAPS closed vs CAPS open|exposure_s_per_worker_h": {
+    "mean_diff": -49.92210000000111,
+    "ci95": [
+      -64.55458249999982,
+      -34.63953250000188
+    ],
+    "p": 2.288818359375e-05,
+    "rel_change_pct": -26.91348906416009
+  },
+  "CAPS closed vs CAPS open|alarms_per_worker_h": {
+    "mean_diff": -105.10999999999999,
+    "ci95": [
+      -109.030125,
+      -100.72975
+    ],
+    "p": 1.9073486328125e-06,
+    "rel_change_pct": -95.85955312357498
+  },
+  "CAPS closed vs CAPS open|false_alert_s_per_worker_h": {
+    "mean_diff": -52.19,
+    "ci95": [
+      -57.05,
+      -47.015
+    ],
+    "p": 1.9073486328125e-06,
+    "rel_change_pct": -52.268402603905855
+  },
+  "CAPS closed vs CAPS open|f1": {
+    "mean_diff": -0.07584271701816107,
+    "ci95": [
+      -0.12208745244470023,
+      -0.02970801268487816
+    ],
+    "p": 0.0055694580078125,
+    "rel_change_pct": -11.735180428624906
+  },
+  "CAPS closed vs CV closed|exposure_s_per_worker_h": {
+    "mean_diff": 1.333799999999782,
+    "ci95": [
+      -7.491794999999883,
+      10.385522500000238
+    ],
+    "p": 0.7779560089111328,
+    "rel_change_pct": 0.9936298330315945
+  },
+  "CAPS closed vs CV closed|alarms_per_worker_h": {
+    "mean_diff": -1.045,
+    "ci95": [
+      -1.525125,
+      -0.565
+    ],
+    "p": 0.0005893707275390625,
+    "rel_change_pct": -18.71083258728738
+  },
+  "CAPS closed vs CV closed|false_alert_s_per_worker_h": {
+    "mean_diff": -149.78000000000003,
+    "ci95": [
+      -157.41000000000003,
+      -141.96487500000003
+    ],
+    "p": 1.9073486328125e-06,
+    "rel_change_pct": -75.86102106969207
+  },
+  "CAPS closed vs CV closed|f1": {
+    "mean_diff": 0.1870267570939412,
+    "ci95": [
+      0.15509371227511834,
+      0.21846069846100305
+    ],
+    "p": 1.9073486328125e-06,
+    "rel_change_pct": 48.77912310718593
+  }
+}

@@ -122,6 +122,73 @@ def main(res_dir, fig_dir):
         ax.set_ylabel("Exposure (s per worker-hour)")
         ax.legend(frameon=False)
         save(fig, fig_dir, "fig_pareto")
+    # ---- Fig: parameter study (lambda, u*, detector accuracy)
+    prm_p = os.path.join(res_dir, "params.json")
+    if os.path.exists(prm_p):
+        prm = json.load(open(prm_p))
+        fig, axs = plt.subplots(2, 3, figsize=(DOUBLE, 105 * MM), sharex="col", layout="constrained")
+        specs = (("lam", "Forgetting factor $\\lambda$"), ("u_verify", "Ignorance threshold $u^\\star$"),
+                 ("vis_acc", "Detector accuracy $a_v$"))
+        for c, (name, lab) in enumerate(specs):
+            for r, (met, ylab) in enumerate((("false_alert_s_per_worker_h", "False-alert time (s per worker-hour)"),
+                                             ("exposure_s_per_worker_h", "Exposure (s per worker-hour)"))):
+                ax = axs[r, c]
+                for m in ("Bayes-fusion", "CAPS (evidential)"):
+                    pts = sorted((float(k.split("|")[1]), v[met][0]) for k, v in prm.items()
+                                 if k.startswith(name + "|") and k.endswith("|" + m))
+                    if pts:
+                        ax.plot([p[0] for p in pts], [p[1] for p in pts], "-o", color=COL[m],
+                                label=m.replace(" (evidential)", ""))
+                if name == "vis_acc":
+                    pts = sorted((float(k.split("|")[1]), v[met][0]) for k, v in prm.items()
+                                 if k.startswith("remedy|") and k.endswith("|0.7"))
+                    ax.plot([p[0] for p in pts], [p[1] for p in pts], "--s", color=COL["CAPS (evidential)"],
+                            mfc="white", label="CAPS, $\\lambda=0.7$")
+                if met == "false_alert_s_per_worker_h" and name != "u_verify":
+                    ax.set_yscale("log")
+                elif met == "false_alert_s_per_worker_h":
+                    ax.set_ylim(0, 80)
+                else:
+                    ax.set_ylim(0, 230)
+                ax.set_ylabel(ylab if c == 0 else "")
+                ax.text(-0.02, 1.04, "(" + "abcdef"[3 * r + c] + ")", transform=ax.transAxes, fontweight="bold")
+                if r == 1:
+                    ax.set_xlabel(lab)
+        h, l = axs[0, 2].get_legend_handles_labels()
+        fig.legend(h, l, loc="outside lower center", ncol=3, frameon=False)
+        save(fig, fig_dir, "fig_params")
+
+    # ---- Fig: runtime scalability
+    rt_p = os.path.join(res_dir, "runtime.json")
+    if os.path.exists(rt_p):
+        rt = {int(k): v for k, v in json.load(open(rt_p)).items()}
+        fig, ax = plt.subplots(figsize=(SINGLE, 55 * MM), layout="constrained")
+        ns = sorted(rt)
+        ax.plot(ns, [rt[n] for n in ns], "-o", color=COL["CAPS (evidential)"], label="CAPS update (5 items)")
+        ax.axhline(1000, color="k", ls="--", lw=0.8, label="1-s real-time budget")
+        ax.set_xscale("log"); ax.set_yscale("log")
+        ax.set_xlabel("Number of workers $N$"); ax.set_ylabel("Time per step (ms)")
+        ax.legend(frameon=False)
+        save(fig, fig_dir, "fig_runtime")
+    # ---- Fig: per-seed distributions
+    ps_p = os.path.join(res_dir, "per_seed.json")
+    if os.path.exists(ps_p):
+        ps = json.load(open(ps_p))
+        order = ("CV closed", "Bayes closed", "CAPS open", "CAPS closed")
+        cols = (COL["CV-only"], COL["Bayes-fusion"], "#f4a3ad", COL["CAPS (evidential)"])
+        fig, axs = plt.subplots(1, 3, figsize=(DOUBLE, 60 * MM), layout="constrained")
+        for ax, (met, lab) in zip(axs, (("exposure_s_per_worker_h", "Exposure (s per worker-hour)"),
+                                        ("alarms_per_worker_h", "Alarms per worker-hour"),
+                                        ("false_alert_s_per_worker_h", "False-alert time (s per worker-hour)"))):
+            bp = ax.boxplot([ps[o][met] for o in order], patch_artist=True, widths=0.6,
+                            medianprops=dict(color="k", lw=1.0), flierprops=dict(markersize=3))
+            for patch, c in zip(bp["boxes"], cols):
+                patch.set_facecolor(c); patch.set_linewidth(0.6)
+            ax.set_xticks(range(1, 5), ["CV\nclosed", "Bayes\nclosed", "CAPS\nopen", "CAPS\nclosed"])
+            ax.set_ylabel(lab)
+            if met == "alarms_per_worker_h":
+                ax.set_yscale("log")
+        save(fig, fig_dir, "fig_boxplots")
     print("PNG figures (%d dpi) written to %s" % (DPI, fig_dir))
 
 
