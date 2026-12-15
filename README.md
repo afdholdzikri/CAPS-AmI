@@ -18,7 +18,7 @@ pip install -r requirements.txt
 ## Reproduce the results
 ```bash
 python caps_sim.py --seeds 20 --horizon 1800 --out results --sweep   # main comparison, ablation, sensitivity, Pareto (~30 min on 4 cores)
-python make_figures.py results figs                                  # figures + LaTeX table
+python make_figures.py results figs                                  # Elsevier-compliant PNG figures (1000 dpi) + LaTeX table
 python trace_example.py figs                                         # illustrative single-worker trace
 ```
 
