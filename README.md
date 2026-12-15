@@ -3,6 +3,7 @@
 Reproducible simulation code for the paper:
 
 **Context-Aware Protective-State Framework: Evidential Vision–Wearable Fusion for Closed-Loop PPE Compliance in Ambient Intelligence**
+
 A. Dzikri, R. F. Rachmadi, D. E. Kurniawan, M. Hariadi (submitted to *Journal of Automation and Intelligence*).
 
 CAPS-AmI formulates PPE compliance in ambient-intelligence environments as context-conditioned protective-state estimation (Dempster–Shafer evidential fusion of camera and wearable evidence) plus supervisory regulation (hysteresis/dwell-time intervention policy with uncertainty-triggered re-observation).
